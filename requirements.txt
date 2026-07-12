@@ -1,0 +1,9 @@
+# Retail Sales Analytics & Business Insights
+# Python Dependencies
+
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.9.2
+seaborn==0.13.2
+openpyxl==3.1.5
+sqlalchemy==2.0.35
